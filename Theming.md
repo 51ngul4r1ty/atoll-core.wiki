@@ -13,6 +13,8 @@ In some cases an additional specifier is required for the type, for example, the
 |            | --normal-active-page-color=#ddd          | --inverted-active-page-color=#555 |
 |            | --normal-focus-page-color=#eee           | --inverted-focus-page-color=#444  |
 |            | --normal-hover-shadow=rgba(0, 0, 0, 0.4) | N/A                               |
-|            | --normal-hover-shadow-size=0.6rem        | N/A
-|            | --medium-font-size=1.0rem                | N/A
-|            | --large-font-size=1.25rem                | N/A
+|            | --normal-hover-shadow-size=0.6rem        | N/A                               |
+|            | --medium-font-size=1.0rem                | N/A                               |
+|            | --large-font-size=1.25rem                | N/A                               |
+
+The themes and theme variables are defined in the `atoll-shared` repo in the `./src/themes/all.ts` file.
