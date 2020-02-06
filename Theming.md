@@ -2,5 +2,5 @@ Atoll uses CSS modules to style components.  The theming is handled via custom p
 
 | Variable            | Normal Color | Inverted Color |
 |---------------------|--------------|----------------|
-| --normal-pen-color  | black        | white          |
 | --normal-page-color | white        | black          |
+| --normal-pen-color  | black        | white          |
