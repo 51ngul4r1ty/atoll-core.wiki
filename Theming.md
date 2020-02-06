@@ -1,5 +1,11 @@
 Atoll uses CSS modules to style components.  The theming is handled via custom properties (variables).  This page will list the variables and their default values.
 
+Theme variable naming follows this convention: --{modifier}[-{action}]-{object}-{type}
+
+For example, modifier could be "normal" or "inverted", with an object like "page" or "pen", and a type being "color" or "size".
+
+In some cases an action is required, for example, "hover" to indicate that this variable is only applied for the case where the user hovers over the element.
+
 | Color Name | Normal Variable                          | Inverted Variable                 |
 |------------|------------------------------------------|-----------------------------------|
 | Page Color | --normal-page-color=white                | --inverted-page-color=black       |
