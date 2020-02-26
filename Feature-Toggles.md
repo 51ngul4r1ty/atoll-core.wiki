@@ -3,3 +3,5 @@ The current implementation involves hard-coded feature toggles that are accessed
 ```
 adapter.updateFlags({ showEditButton: true });
 ```
+
+The hard-coded feature toggles can be found in the atoll-core repo inside the `src/server/api/data` folder.
