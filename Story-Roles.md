@@ -2,9 +2,12 @@ Stories are written with the following format: "As a <role>, I can <do something
 
 This page documents the various roles that are used for the Atoll project.
 
-| Role        | Description                                                                    |
-|-------------|--------------------------------------------------------------------------------|
-| PO          | The Product Owner role represents what a typical PO would do using Atoll.      |
-| Developer   | The Developer role represents what a typical Developer would do *USING* Atoll. |
-| Contributor | The Contributor role represents Atoll developers working with the Atoll code.  |
-| ScrumMaster | Self-explanatory based on the above.                                           |
+| Role        | Description                                                                              |
+|-------------|------------------------------------------------------------------------------------------|
+| PO          | The Product Owner role represents what a typical PO would do using Atoll.                |
+| Developer   | The Developer role represents what a typical Developer would do *USING* Atoll.           |
+| Contributor | The Contributor role represents Atoll Software/QA Engineers working with the Atoll code. |
+| ScrumMaster | Self-explanatory based on the above.                                                     |
+| Tester      | This is a general term to represent QA Engineers broadly.                                |
+
+
