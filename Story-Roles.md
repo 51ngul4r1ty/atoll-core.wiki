@@ -9,5 +9,5 @@ This page documents the various roles that are used for the Atoll project.
 | Contributor | The Contributor role represents Atoll Software/QA Engineers working with the Atoll code. |
 | ScrumMaster | Self-explanatory based on the above.                                                     |
 | Tester      | This is a general term to represent QA Engineers broadly.                                |
-
+| User        | A general "catch all" role when any user would be interested in this functionality.      |
 
