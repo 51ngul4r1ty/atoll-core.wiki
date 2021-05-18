@@ -18,6 +18,11 @@ Development Related Information
 
 [[Troubleshooting Dev Issues]]
 
+Design Related Information
+==========================
+
+[[Button Design Guidelines]]
+
 Process Related Information
 ===========================
 
