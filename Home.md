@@ -5,6 +5,11 @@ Storybook
 
 [Atoll Shared Component Storybook](https://51ngul4r1ty.github.io/atoll-shared/storybook/index.html)
 
+User Guide
+==========
+
+[[User Guide Story Splitting]]
+
 Development Related Information
 ===============================
 
