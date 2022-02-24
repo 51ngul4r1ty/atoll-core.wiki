@@ -8,7 +8,7 @@ Storybook
 User Guide
 ==========
 
-[[User Guide Story Splitting|Story Splitting]]  
+[[Story Splitting|User Guide Story Splitting]]  
 
 Development Related Information
 ===============================
