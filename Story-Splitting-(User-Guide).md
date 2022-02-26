@@ -12,12 +12,14 @@ Reasons for Story Splitting
 Story Continuation
 ------------------
 
-(Todo)
+This is really just the same story but the team couldn't finish it in one sprint, so they had to carry on into the next sprint.  The problem with most other systems is that they make you turn this into multiple stories when it really isn't.  That's a very simplistic view of what actually happens with you continue a story into another sprint.
+
+What actually happens is that the tasks, that were done for the first part of the story, were done in the previous sprint so they should stay there.  Also, since the story is continuing into the next sprint the team cannot yet claim the points associated with that story.  However, a specific number of points worth of work has been completed- so the continued story can't really have the same "point value" anymore.  So, Atoll takes the approach of allowing you to assign "remaining points" to a story in the new sprint.  
 
 Story Refactoring
 -----------------
 
-(Todo)
+This could be grouped under "refinement" as well.  Essentially, the story is too big as it is and it can be broken down into smaller parts.  Unlike a "continuation" split, this type of splitting should only happen before work is done on the story.
 
 
 
