@@ -16,8 +16,12 @@ This is really just the same story but the team couldn't finish it in one sprint
 
 What actually happens is that the tasks, that were done for the first part of the story, were done in the previous sprint so they should stay there.  Also, since the story is continuing into the next sprint the team cannot yet claim the points associated with that story.  However, a specific number of points worth of work has been completed- so the continued story can't really have the same "point value" anymore.  So, Atoll takes the approach of allowing you to assign "remaining points" to a story in the new sprint.  
 
-An example:
-We have story #222 (a 13 pointer) `As a PO, I can split an unfinished story, so that the team can continue work in the next sprint` that cannot be completed in sprint 261.  It gets split to sprint 262 and the team estimates that they've completed 25% of it (just 3 points)- so that leaves 10 points remaining.
+An example:  
+```
+Story #222, a 13 pointer titled `As a PO, I can split an unfinished story, so that the team can continue work in the next sprint` cannot be completed in sprint 261.  It gets split to sprint 262 and the team estimates that they've completed 25% of it (just ~3 points)- so that leaves 10 points remaining.  Part #1 has 3 of 13 completed, while Part #2 has 10 of 13 remaining.
+
+It is possible to perform actions with these "story parts" similar to full stories, but a few rules apply when moving parts into and out of sprints.
+```
 
 Story Refactoring
 -----------------
