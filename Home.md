@@ -9,6 +9,7 @@ User Guide
 ==========
 
 [[Story Splitting|Story Splitting (User Guide)]]  
+[[Opinionated Scrum with Atoll]]
 
 Development Related Information
 ===============================
