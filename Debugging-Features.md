@@ -9,8 +9,7 @@ This troubleshooting tool can be used whenever something unusual is observed wit
 How to Use
 ----------
 
-`https://{atoll-host-fqdn}/debug/backlog-item-rank`
-(this will be renamed to `https://{atoll-host-fqdn}/debug/product-backlog-items` in future)
+`https://{atoll-host-fqdn}/debug/product-backlog-items`
 
 For example:
 
