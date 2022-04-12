@@ -13,5 +13,6 @@ How to Use
 
 For example:
 
-![image](https://user-images.githubusercontent.com/41717340/95654268-f0884280-0acc-11eb-95e3-9b90ad7e1d2d.png)
+![image](https://user-images.githubusercontent.com/41717340/162853449-cff0d15f-eb24-4124-afc7-553567c877fc.png)
+
 
