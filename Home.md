@@ -32,6 +32,8 @@ Design Related Information
 
 [[Button Design Guidelines]]
 
+[VS Code Icons in Labels](https://code.visualstudio.com/api/references/icons-in-labels)
+
 Process Related Information
 ===========================
 
