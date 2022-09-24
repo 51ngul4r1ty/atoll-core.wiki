@@ -1,3 +1,5 @@
+NOTE: This information may no longer be valid... Atoll has moved over to Node 16+ and this was probably contributed at a time when either Node v10 or v12 was used by Atoll.
+
 Unsupported Version of Node
 ===========================
 
