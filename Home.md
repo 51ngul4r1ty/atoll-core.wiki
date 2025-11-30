@@ -12,6 +12,8 @@ User Guide
 
 [[Opinionated Scrum with Atoll]]
 
+[[Special Features]]
+
 Development Related Information
 ===============================
 
