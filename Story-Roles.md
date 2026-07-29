@@ -1,4 +1,4 @@
-Stories are written with the following format: "As a <role>, I can <do something>, so that I can <derive some value>"
+Stories are written with the following format: "As a <role>, I can <do something>, so that I can <derive some value>".  Note that the role is typically written in lowercase except where abbreviations or product names are involved (like "PO" or "VS Code"), so for example "Developer using VS Code" becomes "developer using VS Code".
 
 This page documents the various roles that are used for the Atoll project.
 
